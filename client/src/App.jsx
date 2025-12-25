@@ -8,7 +8,7 @@ import {
   Cpu, Trash2, Shield, Lock, CheckCircle, Terminal 
 } from 'lucide-react';
 
-const API_URL = 'http://localhost:5000'; 
+const API_URL = 'https://vaultstream-backend.onrender.com';
 const socket = io(API_URL);
 
 // --- COMPONENT: SYSTEM BOOT (LOADING SCREEN) ---
